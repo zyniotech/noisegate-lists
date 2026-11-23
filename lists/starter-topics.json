@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "listId": "open-channel-topics",
+  "name": "Open Channel Directory — Neutral Topics & Signals",
+  "description": "Community-maintained, source-backed directory categorizing public YouTube channels by neutral content topics.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-11-23T15:00:00Z",
+  "channels": {
+    "UCYO_jab_esuFRV4b17AJtAw": {
+      "topics": ["science", "education"],
+      "note": "3Blue1Brown (@3blue1brown) — mathematics visualizations and STEM explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw"
+    },
+    "UCHnyfMqiRRG1u-2MsSQLbXA": {
+      "topics": ["science", "education"],
+      "note": "Veritasium (@veritasium) — physics, engineering, and scientific inquiry videos.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA"
+    },
+    "UCsXVk37bltHxD1rDPwtNM8Q": {
+      "topics": ["science", "education"],
+      "note": "Kurzgesagt – In a Nutshell (@kurzgesagt) — animated science and philosophy explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q"
+    },
+    "UCBJycsmduvYEL83R_U4JriQ": {
+      "topics": ["technology"],
+      "note": "Marques Brownlee (@mkbhd) — consumer hardware and technology journalism.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ"
+    },
+    "UC_x5XG1OV2P6uZZ5FSM9Ttw": {
+      "topics": ["technology", "education"],
+      "note": "Google for Developers (@GoogleDevelopers) — official software engineering and developer documentation.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw"
+    },
+    "UCsooa4yRKGN_zEE8iknghZA": {
+      "topics": ["education"],
+      "note": "TED-Ed (@TEDEd) — curated animated educational lessons.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCsooa4yRKGN_zEE8iknghZA"
+    },
+    "UC1sELGmy5jp5fQUugmuYlXQ": {
+      "topics": ["gaming"],
+      "note": "Minecraft (@Minecraft) — official game announcements, updates, and community spotlights.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC1sELGmy5jp5fQUugmuYlXQ"
+    },
+    "UC4eYXhJI4-7wSWc8UNRwD4A": {
+      "topics": ["music"],
+      "note": "NPR Music (@NPRMusic) — live concert performances and music sessions.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A"
+    }
+  },
+  "handles": {
+    "@3blue1brown": {
+      "topics": ["science", "education"],
+      "note": "Canonical handle alias for UCYO_jab_esuFRV4b17AJtAw.",
+      "evidenceUrl": "https://www.youtube.com/@3blue1brown"
+    },
+    "@veritasium": {
+      "topics": ["science", "education"],
+      "note": "Canonical handle alias for UCHnyfMqiRRG1u-2MsSQLbXA.",
+      "evidenceUrl": "https://www.youtube.com/@veritasium"
+    },
+    "@kurzgesagt": {
+      "topics": ["science", "education"],
+      "note": "Canonical handle alias for UCsXVk37bltHxD1rDPwtNM8Q.",
+      "evidenceUrl": "https://www.youtube.com/@kurzgesagt"
+    },
+    "@mkbhd": {
+      "topics": ["technology"],
+      "note": "Canonical handle alias for UCBJycsmduvYEL83R_U4JriQ.",
+      "evidenceUrl": "https://www.youtube.com/@mkbhd"
+    },
+    "@GoogleDevelopers": {
+      "topics": ["technology", "education"],
+      "note": "Canonical handle alias for UC_x5XG1OV2P6uZZ5FSM9Ttw.",
+      "evidenceUrl": "https://www.youtube.com/@GoogleDevelopers"
+    },
+    "@TEDEd": {
+      "topics": ["education"],
+      "note": "Canonical handle alias for UCsooa4yRKGN_zEE8iknghZA.",
+      "evidenceUrl": "https://www.youtube.com/@TEDEd"
+    },
+    "@NPRMusic": {
+      "topics": ["music"],
+      "note": "Canonical handle alias for UC4eYXhJI4-7wSWc8UNRwD4A.",
+      "evidenceUrl": "https://www.youtube.com/@NPRMusic"
+    }
+  }
+}

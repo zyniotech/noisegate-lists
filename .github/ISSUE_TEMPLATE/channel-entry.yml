@@ -1,0 +1,64 @@
+name: Suggest Channel Entry
+description: Submit factual, neutral topic or observable signal metadata for a YouTube channel.
+title: "[Entry] "
+labels: ["entry-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit verifiable metadata only. **Do not include value judgments, insults, or speculation.**
+        All entries require a canonical YouTube Channel ID (`UC...`) or `@handle` and a public `https://` source link.
+  - type: input
+    id: channel_id
+    attributes:
+      label: YouTube Channel ID (UC...)
+      description: Canonical 24-character ID starting with UC (preferred over handles because handles can change).
+      placeholder: UCxxxxxxxxxxxxxxxxxxxxxx
+    validations:
+      required: false
+  - type: input
+    id: channel_handle
+    attributes:
+      label: YouTube Handle (@...)
+      placeholder: "@example"
+    validations:
+      required: false
+  - type: input
+    id: channel_name
+    attributes:
+      label: Channel Display Name
+      placeholder: Example Channel
+    validations:
+      required: true
+  - type: input
+    id: topics
+    attributes:
+      label: Neutral Topics (comma-separated slugs)
+      description: "Valid slugs: science, technology, education, documentary, entertainment, gaming, news-politics, finance-business, music, sports, lifestyle-vlogs, kids-family"
+      placeholder: science, education
+    validations:
+      required: false
+  - type: input
+    id: signals
+    attributes:
+      label: Observable Public Signals (optional, comma-separated)
+      description: "Valid slugs: ypp-memberships, ypp-super-thanks, ypp-super-chat, ypp-shopping, yt-paid-promotion, yt-synthetic-disclosure"
+      placeholder: ypp-memberships
+    validations:
+      required: false
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Public Evidence URL (https://)
+      description: Direct link to the YouTube channel, watch page disclosure, or primary public source.
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Neutral Factual Note (optional, max 240 chars)
+      description: Objective description only (no framing or commentary).
+      placeholder: "Channel publishes weekly mathematics explainer videos."
+    validations:
+      required: false

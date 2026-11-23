@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Extension Bug Reports & Feature Requests
+    url: https://github.com/zyniotech/noisegate/issues
+    about: Issues with the NoiseGate browser extension itself belong in zyniotech/noisegate.

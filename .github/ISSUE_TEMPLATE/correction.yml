@@ -1,0 +1,70 @@
+name: Request Correction or Removal
+description: Report outdated topics, changed handles, incorrect metadata, or request entry removal.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every community entry can be updated or removed when primary evidence changes.
+        Please provide the channel identifier and link to supporting evidence.
+  - type: input
+    id: channel_id
+    attributes:
+      label: YouTube Channel ID (UC...)
+      placeholder: UCxxxxxxxxxxxxxxxxxxxxxx
+    validations:
+      required: false
+  - type: input
+    id: channel_handle
+    attributes:
+      label: YouTube Handle (@...)
+      placeholder: "@example"
+    validations:
+      required: false
+  - type: input
+    id: channel_name
+    attributes:
+      label: Channel Display Name
+      placeholder: Example Channel
+    validations:
+      required: false
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type
+      options:
+        - Update topics
+        - Update observable signals
+        - Remove entry
+        - Other factual correction
+    validations:
+      required: true
+  - type: input
+    id: topics
+    attributes:
+      label: Requested Topics (if updating)
+      placeholder: science, technology
+    validations:
+      required: false
+  - type: input
+    id: signals
+    attributes:
+      label: Requested Signals (if updating)
+      placeholder: ypp-memberships
+    validations:
+      required: false
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Supporting Evidence URL (https://)
+      placeholder: https://www.youtube.com/channel/UC...
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Details
+      description: Briefly describe what changed or needs correction.
+    validations:
+      required: true

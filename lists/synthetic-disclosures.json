@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "listId": "synthetic-disclosures",
+  "name": "Verified Synthetic Disclosures Directory",
+  "description": "Curated directory reserved strictly for channels with verifiable official YouTube synthetic-media disclosures or public creator statements.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-11-23T15:00:00Z",
+  "channels": {},
+  "handles": {}
+}

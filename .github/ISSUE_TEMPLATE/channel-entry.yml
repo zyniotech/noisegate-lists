@@ -7,7 +7,16 @@ body:
     attributes:
       value: |
         Submit verifiable metadata only. **Do not include value judgments, insults, or speculation.**
-        All entries require a canonical YouTube Channel ID (`UC...`) or `@handle` and a public `https://` source link.
+        Provide at least one canonical YouTube Channel ID (`UC...`) or `@handle`, plus a public `https://` source link.
+  - type: dropdown
+    id: target_list
+    attributes:
+      label: Target Directory List
+      options:
+        - open-channel-topics (starter-topics.json)
+        - synthetic-disclosures (synthetic-disclosures.json)
+    validations:
+      required: true
   - type: input
     id: channel_id
     attributes:

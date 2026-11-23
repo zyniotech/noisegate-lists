@@ -51,7 +51,7 @@ body:
     id: signals
     attributes:
       label: Observable Public Signals (optional, comma-separated)
-      description: "Valid slugs: ypp-memberships, ypp-super-thanks, ypp-super-chat, ypp-shopping, yt-paid-promotion, yt-synthetic-disclosure"
+      description: "Valid slugs: ypp-partner, ypp-memberships, ypp-super-thanks, ypp-super-chat, ypp-shopping, yt-paid-promotion, yt-synthetic-disclosure"
       placeholder: ypp-memberships
     validations:
       required: false

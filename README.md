@@ -24,7 +24,7 @@ Public, neutral, source-backed channel directories for the [NoiseGate](https://g
 `science`, `technology`, `education`, `documentary`, `entertainment`, `gaming`, `news-politics`, `finance-business`, `music`, `sports`, `lifestyle-vlogs`, `kids-family`
 
 ### Observable Signals (`signals`)
-`ypp-memberships`, `ypp-super-thanks`, `ypp-super-chat`, `ypp-shopping`, `yt-paid-promotion`, `yt-synthetic-disclosure`
+`ypp-partner`, `ypp-memberships`, `ypp-super-thanks`, `ypp-super-chat`, `ypp-shopping`, `yt-paid-promotion`, `yt-synthetic-disclosure`
 
 ## Submitting or Correcting an Entry
 

@@ -22,6 +22,7 @@ const VALID_TOPICS = new Set([
 ]);
 
 const VALID_SIGNALS = new Set([
+  'ypp-partner',
   'ypp-memberships',
   'ypp-super-thanks',
   'ypp-super-chat',

@@ -14,6 +14,7 @@ Public, neutral, source-backed channel directories for the [NoiseGate](https://g
 - `registry.json`: Public directory manifest discovered by NoiseGate (`schemaVersion: 1`).
 - `lists/starter-topics.json`: Channel Topics (`schemaVersion: 2`).
 - `lists/trusted-creators.json`: Trusted Independent Creators (`schemaVersion: 2`).
+- `lists/human-verified-sources.json`: Human-Verified Authentic Channels, strict manual review (`schemaVersion: 2`).
 - `lists/synthetic-disclosures.json`: AI & Synthetic Channels with verified disclosures (`schemaVersion: 2`).
 - `lists/ai-channels.json`: AI Content & Automation watchlist (`schemaVersion: 2`).
 - `lists/content-farms.json`: Content Farms & Reuploads (`schemaVersion: 2`).

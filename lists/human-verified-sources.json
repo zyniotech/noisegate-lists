@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "listId": "human-verified-sources",
+  "name": "Human-Verified Authentic Channels (Strict Review)",
+  "description": "Strictly human-reviewed positive directory. Channels are added only after manual verification of creator authenticity and track record against recurring misinformation.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-12-07T19:00:00Z",
+  "channels": {},
+  "handles": {}
+}

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T16:30:00Z",
+  "updatedAt": "2026-12-07T16:00:00Z",
   "lists": [
     {
       "id": "open-channel-topics",
-      "name": "Open Channel Directory: Neutral Topics & Signals (JSON v2)",
-      "description": "Community-maintained, source-backed directory categorizing channels by neutral topics (Science, Technology, Education, Gaming, Music) and verifiable disclosures.",
+      "name": "Channel Topics (Science, Tech, Gaming, ...)",
+      "description": "Community directory categorizing YouTube channels by neutral content topics.",
       "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/starter-topics.json",
       "homepage": "https://github.com/zyniotech/noisegate-lists",
       "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
@@ -15,8 +15,20 @@
       "maintainer": "zyniotech / Community"
     },
     {
+      "id": "trusted-creators",
+      "name": "Trusted Independent Creators (Positive)",
+      "description": "Curated positive directory of verified independent educational, science, and documentary creators.",
+      "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/trusted-creators.json",
+      "homepage": "https://github.com/zyniotech/noisegate-lists",
+      "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+      "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+      "defaultAction": "label",
+      "kind": "community",
+      "maintainer": "zyniotech / Community"
+    },
+    {
       "id": "synthetic-disclosures",
-      "name": "Verified Synthetic Disclosures Directory (JSON v2)",
+      "name": "AI & Synthetic Channels (Verified Disclosure)",
       "description": "Curated directory reserved strictly for channels with verifiable official YouTube synthetic-content disclosures.",
       "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/synthetic-disclosures.json",
       "homepage": "https://github.com/zyniotech/noisegate-lists",
@@ -27,8 +39,44 @@
       "maintainer": "zyniotech / Community"
     },
     {
+      "id": "ai-channels",
+      "name": "AI Content & Automation (Watchlist)",
+      "description": "Source-backed directory of channels publishing primarily AI-generated video, voice, or automated uploads.",
+      "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/ai-channels.json",
+      "homepage": "https://github.com/zyniotech/noisegate-lists",
+      "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+      "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+      "defaultAction": "label",
+      "kind": "community",
+      "maintainer": "zyniotech / Community"
+    },
+    {
+      "id": "content-farms",
+      "name": "Content Farms & Reuploads (Negative)",
+      "description": "Source-backed directory of repetitive mass-produced uploads, clip reuploads, and compilation channels.",
+      "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/content-farms.json",
+      "homepage": "https://github.com/zyniotech/noisegate-lists",
+      "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+      "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+      "defaultAction": "dim",
+      "kind": "community",
+      "maintainer": "zyniotech / Community"
+    },
+    {
+      "id": "sponsored-channels",
+      "name": "Sponsored & Paid Promotions",
+      "description": "Source-backed directory of channels and videos with verified paid promotion or sponsorship disclosures.",
+      "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/sponsored-channels.json",
+      "homepage": "https://github.com/zyniotech/noisegate-lists",
+      "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+      "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+      "defaultAction": "label",
+      "kind": "signals",
+      "maintainer": "zyniotech / Community"
+    },
+    {
       "id": "aislist-test-sample",
-      "name": "AiSList: Curated 25-Channel Test Sample (JSON v1)",
+      "name": "AiSList: Test Sample (25 Channels)",
       "description": "Small 25-channel subset sampled from Override92/AiSList for quick local verification without loading the full upstream list.",
       "url": "https://raw.githubusercontent.com/zyniotech/noisegate-lists/main/lists/aislist-test-sample.json",
       "homepage": "https://github.com/Override92/AiSList",
@@ -39,7 +87,7 @@
     },
     {
       "id": "aislist-warnlist",
-      "name": "AiSList: Community Warnlist (Plain-Text, ~1.3k Channels)",
+      "name": "AiSList: Community AI Watchlist (~1.3k Channels)",
       "description": "Medium-confidence AI channels maintained upstream by Override92/AiSList.",
       "url": "https://raw.githubusercontent.com/Override92/AiSList/main/AiSList/aislist_warnlist.txt",
       "homepage": "https://github.com/Override92/AiSList",
@@ -49,7 +97,7 @@
     },
     {
       "id": "aislist-blocklist",
-      "name": "AiSList: Full Blocklist (Plain-Text, ~70k Channels)",
+      "name": "AiSList: Full AI Blocklist (~70k Channels)",
       "description": "High-confidence AI channels maintained upstream by Override92/AiSList.",
       "url": "https://raw.githubusercontent.com/Override92/AiSList/main/AiSList/aislist_blocklist.txt",
       "homepage": "https://github.com/Override92/AiSList",

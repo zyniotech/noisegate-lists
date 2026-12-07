@@ -12,8 +12,12 @@ Public, neutral, source-backed channel directories for the [NoiseGate](https://g
 ## Repository Layout
 
 - `registry.json`: Public directory manifest discovered by NoiseGate (`schemaVersion: 1`).
-- `lists/starter-topics.json`: Neutral topic catalog (`schemaVersion: 2`).
-- `lists/synthetic-disclosures.json`: Channels with verifiable synthetic-media disclosures (`schemaVersion: 2`).
+- `lists/starter-topics.json`: Channel Topics (`schemaVersion: 2`).
+- `lists/trusted-creators.json`: Trusted Independent Creators (`schemaVersion: 2`).
+- `lists/synthetic-disclosures.json`: AI & Synthetic Channels with verified disclosures (`schemaVersion: 2`).
+- `lists/ai-channels.json`: AI Content & Automation watchlist (`schemaVersion: 2`).
+- `lists/content-farms.json`: Content Farms & Reuploads (`schemaVersion: 2`).
+- `lists/sponsored-channels.json`: Sponsored & Paid Promotions (`schemaVersion: 2`).
 - `lists/aislist-test-sample.json`: Curated 25-channel test subset from `Override92/AiSList` (`schemaVersion: 1`).
 - `.github/ISSUE_TEMPLATE/`: Prefilled forms linked directly from the NoiseGate in-page popover (`channel-entry.yml`, `correction.yml`).
 - `scripts/validate.mjs`: Schema, channel ID, evidence URL, and neutrality validator run in GitHub Actions.
@@ -21,7 +25,7 @@ Public, neutral, source-backed channel directories for the [NoiseGate](https://g
 ## Supported Schema v2 Values
 
 ### Topics (`topics`)
-`science`, `technology`, `education`, `documentary`, `entertainment`, `gaming`, `news-politics`, `finance-business`, `music`, `sports`, `lifestyle-vlogs`, `kids-family`
+`science`, `technology`, `programming-ai`, `education`, `documentary`, `history`, `podcasts`, `news-politics`, `finance-business`, `entertainment`, `movies-tv`, `comedy`, `gaming`, `music`, `art-design`, `sports`, `food-cooking`, `travel-outdoors`, `automotive`, `lifestyle-vlogs`, `diy-crafts`, `kids-family`
 
 ### Observable Signals (`signals`)
 `ypp-partner`, `ypp-memberships`, `ypp-super-thanks`, `ypp-super-chat`, `ypp-shopping`, `yt-paid-promotion`, `yt-synthetic-disclosure`

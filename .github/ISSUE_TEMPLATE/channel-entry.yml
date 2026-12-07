@@ -13,8 +13,12 @@ body:
     attributes:
       label: Target Directory List
       options:
-        - open-channel-topics (starter-topics.json)
-        - synthetic-disclosures (synthetic-disclosures.json)
+        - Channel Topics (Science, Tech, Gaming, ...)
+        - Trusted Independent Creators (Positive)
+        - AI & Synthetic Channels (Verified Disclosure)
+        - AI Content & Automation (Watchlist)
+        - Content Farms & Reuploads (Negative)
+        - Sponsored & Paid Promotions
     validations:
       required: true
   - type: input
@@ -43,7 +47,7 @@ body:
     id: topics
     attributes:
       label: Neutral Topics (comma-separated slugs)
-      description: "Valid slugs: science, technology, education, documentary, entertainment, gaming, news-politics, finance-business, music, sports, lifestyle-vlogs, kids-family"
+      description: "Valid slugs: science, technology, programming-ai, education, documentary, history, podcasts, news-politics, finance-business, entertainment, movies-tv, comedy, gaming, music, art-design, sports, food-cooking, travel-outdoors, automotive, lifestyle-vlogs, diy-crafts, kids-family"
       placeholder: science, education
     validations:
       required: false

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "listId": "ai-channels",
+  "name": "AI Content & Automation (Watchlist)",
+  "description": "Source-backed directory of YouTube channels publishing primarily AI-generated video, synthetic voiceover, or automated uploads.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-12-07T16:00:00Z",
+  "channels": {},
+  "handles": {}
+}

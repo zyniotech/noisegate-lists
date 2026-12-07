@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "listId": "open-channel-topics",
-  "name": "Open Channel Directory: Neutral Topics & Signals",
+  "name": "Channel Topics (Science, Tech, Gaming, ...)",
   "description": "Community-maintained, source-backed directory categorizing public YouTube channels by neutral content topics.",
   "homepage": "https://github.com/zyniotech/noisegate-lists",
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-11-23T16:30:00Z",
+  "updatedAt": "2026-12-07T16:00:00Z",
   "channels": {
     "UCYO_jab_esuFRV4b17AJtAw": {
       "topics": ["science", "education"],

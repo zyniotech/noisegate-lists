@@ -46,6 +46,8 @@ const VALID_CATEGORIES = new Set([
   'synthetic-mass-upload',
   'content-farm',
   'reupload-compilation',
+  'scam',
+  'fake-news',
   'verified-independent',
   'disclosure-detected',
   'paid-promotion',

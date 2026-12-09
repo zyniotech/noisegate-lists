@@ -46,8 +46,6 @@ const VALID_CATEGORIES = new Set([
   'synthetic-mass-upload',
   'content-farm',
   'reupload-compilation',
-  'scam',
-  'fake-news',
   'verified-independent',
   'disclosure-detected',
   'paid-promotion',
@@ -58,6 +56,7 @@ const VALID_CATEGORIES = new Set([
 
 const VALID_ACTIONS = new Set(['pass', 'label', 'dim', 'hide']);
 const VALID_KINDS = new Set(['topics', 'signals', 'community']);
+const VALID_TIERS = new Set(['core', 'advanced']);
 
 const ALLOWED_LIST_KEYS = new Set([
   'schemaVersion',
@@ -79,6 +78,7 @@ const ALLOWED_ENTRY_KEYS = new Set([
   'signals',
   'note',
   'evidenceUrl',
+  'verifiedAt',
 ]);
 
 const RESERVED_KEYS = new Set([
@@ -92,8 +92,34 @@ const RESERVED_KEYS = new Set([
 
 const CHANNEL_ID_RE = /^UC[a-zA-Z0-9_-]{22}$/;
 const HANDLE_RE = /^@[\p{L}\p{N}._-]{2,100}$/u;
+const VERIFIED_AT_RE = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z)?$/;
 
-const DISALLOWED_TEXT_PATTERNS = [
+const DISALLOWED_PLACEHOLDER_HOSTS = new Set([
+  'example.com',
+  'example.org',
+  'example.net',
+  'localhost',
+  '127.0.0.1',
+  '0.0.0.0',
+]);
+
+const DISALLOWED_PLACEHOLDER_SUFFIXES = [
+  '.example.com',
+  '.example.org',
+  '.example.net',
+  '.local',
+  '.test',
+  '.invalid',
+];
+
+const DISALLOWED_METADATA_TEXT_PATTERNS = [
+  /\b(?:trash|trashy|garbage|slopware|sloppy)\b/i,
+  /\b(?:scam|scams|scammer|fraud|fraudster|fraudulent|grift|grifter|grifting)\b/i,
+  /\b(?:evil|brainrot|bad channel|worthless|idiot|moron)\b/i,
+  /\b(?:betr(?:ü|u)ger|abzocke|schrott|m(?:ü|u)ll|dreck)\b/i,
+];
+
+const DISALLOWED_ENTRY_TEXT_PATTERNS = [
   /\b(?:trash|trashy|garbage|slop|slopware|sloppy)\b/i,
   /\b(?:scam|scams|scammer|fraud|fraudster|fraudulent|grift|grifter|grifting)\b/i,
   /\b(?:evil|brainrot|bad channel|worthless|idiot|moron)\b/i,
@@ -114,15 +140,24 @@ function assertNonEmptyString(value, context) {
   return true;
 }
 
-function checkNeutralityText(text, context) {
-  for (const pattern of DISALLOWED_TEXT_PATTERNS) {
+function checkNeutralityText(text, context, { entryLevel = false } = {}) {
+  const patterns = entryLevel ? DISALLOWED_ENTRY_TEXT_PATTERNS : DISALLOWED_METADATA_TEXT_PATTERNS;
+  for (const pattern of patterns) {
     if (pattern.test(text)) {
       fail(`${context} violates neutrality rule (matched ${pattern}): "${text}"`);
     }
   }
 }
 
-function assertHttpsUrl(value, context) {
+function isPlaceholderHostname(hostname) {
+  const host = hostname.toLowerCase();
+  if (DISALLOWED_PLACEHOLDER_HOSTS.has(host)) return true;
+  if (DISALLOWED_PLACEHOLDER_SUFFIXES.some((suffix) => host.endsWith(suffix))) return true;
+  if (!host.includes('.')) return true;
+  return false;
+}
+
+function assertHttpsUrl(value, context, { rejectPlaceholders = false } = {}) {
   if (typeof value !== 'string' || !value.startsWith('https://')) {
     fail(`${context}: expected https:// URL, got ${JSON.stringify(value)}`);
     return;
@@ -131,6 +166,10 @@ function assertHttpsUrl(value, context) {
     const parsed = new URL(value);
     if (!parsed.hostname || parsed.username || parsed.password) {
       fail(`${context}: URL must not include credentials or empty host`);
+      return;
+    }
+    if (rejectPlaceholders && isPlaceholderHostname(parsed.hostname)) {
+      fail(`${context}: placeholder or local domain rejected (${parsed.hostname})`);
     }
   } catch {
     fail(`${context}: invalid URL ${value}`);
@@ -233,6 +272,9 @@ function validateRegistry() {
     if (!VALID_KINDS.has(item.kind)) {
       fail(`${ctx}.kind invalid: ${item.kind}`);
     }
+    if ('tier' in item && !VALID_TIERS.has(item.tier)) {
+      fail(`${ctx}.tier invalid: ${item.tier} (expected "core" or "advanced")`);
+    }
 
     if (typeof item.url === 'string') {
       const localTarget = resolveLocalRepoPathFromUrl(item.url);
@@ -296,7 +338,17 @@ function validateEntryMap(map, mapName, fileLabel, schemaVersion) {
       }
     }
 
-    assertHttpsUrl(entry.evidenceUrl, `${ctx}.evidenceUrl`);
+    assertHttpsUrl(entry.evidenceUrl, `${ctx}.evidenceUrl`, { rejectPlaceholders: true });
+
+    if (entry.verifiedAt !== undefined) {
+      if (
+        typeof entry.verifiedAt !== 'string' ||
+        !VERIFIED_AT_RE.test(entry.verifiedAt) ||
+        Number.isNaN(Date.parse(entry.verifiedAt))
+      ) {
+        fail(`${ctx}.verifiedAt must be a valid YYYY-MM-DD or ISO date string`);
+      }
+    }
 
     if (entry.category !== undefined && !VALID_CATEGORIES.has(entry.category)) {
       fail(`${ctx}.category invalid: ${entry.category}`);
@@ -358,7 +410,7 @@ function validateEntryMap(map, mapName, fileLabel, schemaVersion) {
         if (entry.note.length > 240) {
           fail(`${ctx}.note exceeds 240 characters (${entry.note.length})`);
         }
-        checkNeutralityText(entry.note, `${ctx}.note`);
+        checkNeutralityText(entry.note, `${ctx}.note`, { entryLevel: true });
       }
     }
   }
@@ -460,8 +512,132 @@ function validateListsDir(localRegistryEntries) {
   }
 }
 
+function validateAppealsCooldowns() {
+  const cooldownsPath = path.join(ROOT, 'appeals', 'cooldowns.json');
+  const label = 'appeals/cooldowns.json';
+  if (!fs.existsSync(cooldownsPath)) {
+    fail(`Missing ${label}`);
+    return;
+  }
+
+  let data;
+  try {
+    data = JSON.parse(fs.readFileSync(cooldownsPath, 'utf8'));
+  } catch (err) {
+    fail(`${label}: invalid JSON (${err.message})`);
+    return;
+  }
+
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    fail(`${label}: root JSON must be an object`);
+    return;
+  }
+
+  const allowedRootKeys = new Set(['schemaVersion', 'updatedAt', 'channels']);
+  for (const k of Object.keys(data)) {
+    if (!allowedRootKeys.has(k)) {
+      fail(`${label}: unknown top-level key "${k}"`);
+    }
+  }
+
+  if (data.schemaVersion !== 1) {
+    fail(`${label}.schemaVersion must be 1, got ${data.schemaVersion}`);
+  }
+  if (typeof data.updatedAt !== 'string' || Number.isNaN(Date.parse(data.updatedAt))) {
+    fail(`${label}.updatedAt missing or invalid ISO date`);
+  }
+  if (!data.channels || typeof data.channels !== 'object' || Array.isArray(data.channels)) {
+    fail(`${label}.channels must be an object map`);
+    return;
+  }
+
+  const allowedRecordKeys = new Set([
+    'rejections',
+    'lastRejectedAt',
+    'cooldownUntil',
+    'accountCooldowns',
+    'note',
+  ]);
+
+  let count = 0;
+  for (const [channelId, record] of Object.entries(data.channels)) {
+    count++;
+    const ctx = `${label}.channels["${channelId}"]`;
+    if (RESERVED_KEYS.has(channelId.toLowerCase())) {
+      fail(`${ctx}: reserved property key rejected`);
+      continue;
+    }
+    if (!CHANNEL_ID_RE.test(channelId)) {
+      fail(`${ctx}: invalid channel ID (must match UC + 22 chars)`);
+    }
+    if (!record || typeof record !== 'object' || Array.isArray(record)) {
+      fail(`${ctx}: record must be an object`);
+      continue;
+    }
+    for (const k of Object.keys(record)) {
+      if (!allowedRecordKeys.has(k)) {
+        fail(`${ctx}: unknown property "${k}"`);
+      }
+    }
+    if (!Number.isInteger(record.rejections) || record.rejections < 0) {
+      fail(`${ctx}.rejections must be a non-negative integer`);
+    }
+    if (record.lastRejectedAt !== undefined) {
+      if (typeof record.lastRejectedAt !== 'string' || Number.isNaN(Date.parse(record.lastRejectedAt))) {
+        fail(`${ctx}.lastRejectedAt must be a valid ISO date`);
+      }
+    } else if (Number.isInteger(record.rejections) && record.rejections > 0) {
+      fail(`${ctx}.lastRejectedAt is required when rejections > 0`);
+    }
+    if (record.cooldownUntil !== undefined) {
+      if (typeof record.cooldownUntil !== 'string' || Number.isNaN(Date.parse(record.cooldownUntil))) {
+        fail(`${ctx}.cooldownUntil must be a valid ISO date`);
+      }
+    }
+    if (record.accountCooldowns !== undefined) {
+      if (!record.accountCooldowns || typeof record.accountCooldowns !== 'object' || Array.isArray(record.accountCooldowns)) {
+        fail(`${ctx}.accountCooldowns must be an object map`);
+      } else {
+        for (const [login, val] of Object.entries(record.accountCooldowns)) {
+          if (RESERVED_KEYS.has(login.toLowerCase()) || !login.trim()) {
+            fail(`${ctx}.accountCooldowns["${login}"]: invalid account key`);
+            continue;
+          }
+          if (typeof val === 'string') {
+            if (Number.isNaN(Date.parse(val))) {
+              fail(`${ctx}.accountCooldowns["${login}"]: invalid ISO date`);
+            }
+          } else if (val && typeof val === 'object' && !Array.isArray(val)) {
+            if (typeof val.cooldownUntil !== 'string' || Number.isNaN(Date.parse(val.cooldownUntil))) {
+              fail(`${ctx}.accountCooldowns["${login}"].cooldownUntil must be a valid ISO date`);
+            }
+            if (val.lastRejectedAt !== undefined && (typeof val.lastRejectedAt !== 'string' || Number.isNaN(Date.parse(val.lastRejectedAt)))) {
+              fail(`${ctx}.accountCooldowns["${login}"].lastRejectedAt must be a valid ISO date`);
+            }
+          } else {
+            fail(`${ctx}.accountCooldowns["${login}"]: expected ISO date string or cooldown object`);
+          }
+        }
+      }
+    }
+    if (record.note !== undefined) {
+      if (typeof record.note !== 'string' || !record.note.trim()) {
+        fail(`${ctx}.note must be a non-empty string`);
+      } else {
+        if (record.note.length > 240) {
+          fail(`${ctx}.note exceeds 240 characters`);
+        }
+        checkNeutralityText(record.note, `${ctx}.note`, { entryLevel: true });
+      }
+    }
+  }
+
+  console.log(`OK ${label}: v${data.schemaVersion} (${count} channels)`);
+}
+
 const localRegistryEntries = validateRegistry();
 validateListsDir(localRegistryEntries);
+validateAppealsCooldowns();
 
 if (errors.length > 0) {
   console.error('\nValidation failed:');

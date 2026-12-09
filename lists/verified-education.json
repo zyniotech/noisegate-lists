@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 2,
+  "listId": "verified-education",
+  "name": "Verified Education & Science",
+  "description": "Human-verified directory of non-political STEM, university, museum, computer science, mathematics, and craft education channels.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-12-09T18:00:00Z",
+  "channels": {
+    "UCYO_jab_esuFRV4b17AJtAw": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@3blue1brown: Mathematics visualizations and STEM explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCHnyfMqiRRG1u-2MsSQLbXA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@veritasium: Physics, engineering, and scientific inquiry.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCsXVk37bltHxD1rDPwtNM8Q": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@kurzgesagt: Animated science and philosophy explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCsooa4yRKGN_zEE8iknghZA": {
+      "category": "verified-independent",
+      "topics": ["education"],
+      "note": "@TEDEd: Curated animated educational lessons.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCsooa4yRKGN_zEE8iknghZA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCUHW94eEFW7hkUMVaZz4eDg": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@MinutePhysics: Short physics and astronomy explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCUHW94eEFW7hkUMVaZz4eDg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCoxcjq-8xIDTYp3uz647V5A": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@numberphile: Mathematics videos with university mathematicians.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC9-y-6csu5WGm29I7JiwpnA": {
+      "category": "verified-independent",
+      "topics": ["technology", "programming-ai"],
+      "note": "@Computerphile: Computer science and programming concepts.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCFe-pfe0a9bDvWy74Jd7vFg": {
+      "category": "verified-independent",
+      "topics": ["education", "science"],
+      "note": "@MIT: Massachusetts Institute of Technology lectures and research.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCFe-pfe0a9bDvWy74Jd7vFg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC-EnprmCZ3OXyAoG7vjVNCA": {
+      "category": "verified-independent",
+      "topics": ["education", "science"],
+      "note": "@stanford: Stanford University lectures and academic talks.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC-EnprmCZ3OXyAoG7vjVNCA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC4a-Gbdw7vOaccHmFo40b9g": {
+      "category": "verified-independent",
+      "topics": ["education", "science"],
+      "note": "@khanacademy: Free structured lessons in math, science, and humanities.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC4a-Gbdw7vOaccHmFo40b9g",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCX6b17PVsYBQ0ip5gyeme-Q": {
+      "category": "verified-independent",
+      "topics": ["education", "history"],
+      "note": "@crashcourse: Educational courses across science, history, and literature.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCX6b17PVsYBQ0ip5gyeme-Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCLA_DiR1FfKNvjuUpBHmylQ": {
+      "category": "verified-independent",
+      "topics": ["science", "technology"],
+      "note": "@NASA: Official NASA spaceflight, astronomy, and Earth science.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCrHXK2A9JtiexqwHuWGeSMg": {
+      "category": "verified-independent",
+      "topics": ["science"],
+      "note": "@CERN: Particle physics research from CERN.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCrHXK2A9JtiexqwHuWGeSMg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCZYTClx2T1of7BRZ86-8fow": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@SciShow: Daily science news and research explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCZYTClx2T1of7BRZ86-8fow",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCC552Sd-3nyi_tk2BudLUzA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@asapscience: Illustrated science and biology explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCR1IuLEqb6UEA_zQ81kwXfg": {
+      "category": "verified-independent",
+      "topics": ["technology", "science"],
+      "note": "@RealEngineering: Aerospace, materials, and civil engineering analysis.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCR1IuLEqb6UEA_zQ81kwXfg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCMOqf8ab-42UUQIdVoKwjlQ": {
+      "category": "verified-independent",
+      "topics": ["technology", "science"],
+      "note": "@PracticalEngineeringChannel: Civil engineering and infrastructure explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCMOqf8ab-42UUQIdVoKwjlQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCdp4_l1vPmpN-gDbUwhaRUQ": {
+      "category": "verified-independent",
+      "topics": ["technology", "science"],
+      "note": "@BranchEducation: 3D animations explaining computer hardware and chips.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCsBjURrPoezykLs9EqgamOA": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "technology"],
+      "note": "@Fireship: Concise software engineering and web technology explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCcabW7890RKJzL968QWEykA": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "education"],
+      "note": "@cs50: Harvard University computer science lectures.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCcabW7890RKJzL968QWEykA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCbfYPyITQ-7l4upoX8nvctg": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "science"],
+      "note": "@TwoMinutePapers: Summaries of peer-reviewed AI and graphics papers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC29ju8bIPH5as8OGnQzwJyA": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "education"],
+      "note": "@TraversyMedia: Web development and programming tutorials.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC29ju8bIPH5as8OGnQzwJyA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCS0N5baNlQWJCUrhCEo8WlA": {
+      "category": "verified-independent",
+      "topics": ["technology", "programming-ai"],
+      "note": "@BenEater: Low-level digital electronics and CPU builds.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCS0N5baNlQWJCUrhCEo8WlA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UClM2LuQ1q5WEc23462tQzBg": {
+      "category": "verified-independent",
+      "topics": ["art-design", "education"],
+      "note": "@ProkoTV: Fine art, anatomy, and drawing instruction.",
+      "evidenceUrl": "https://www.youtube.com/channel/UClM2LuQ1q5WEc23462tQzBg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCnkp4xDOwqqJD7sSM3xdUiQ": {
+      "category": "verified-independent",
+      "topics": ["music", "education"],
+      "note": "@adamneely: Music theory, harmony, and performance analysis.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCnkp4xDOwqqJD7sSM3xdUiQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC8R8FRt1KcPiR-rtAflXmeg": {
+      "category": "verified-independent",
+      "topics": ["music", "education"],
+      "note": "@NahreSol: Classical piano composition and music theory.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC8R8FRt1KcPiR-rtAflXmeg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCvpQ-l09fCVxJd3urZbxzHg": {
+      "category": "verified-independent",
+      "topics": ["history", "art-design"],
+      "note": "@BritishMuseum: Curated museum talks and archaeology.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCvpQ-l09fCVxJd3urZbxzHg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCivA7_KLKWo43tFcCkFvydw": {
+      "category": "verified-independent",
+      "topics": ["science", "technology"],
+      "note": "@AppliedScience: Hands-on chemistry, optics, and electronics experiments.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCivA7_KLKWo43tFcCkFvydw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCFhXFikryT4aFcLkLw2LBLA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@nilered: Chemistry experiments and synthesis demonstrations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCFhXFikryT4aFcLkLw2LBLA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCEIwxahdLz7bap-VDs9h35A": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@SteveMould: Physics phenomena and mechanical demonstrations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCEIwxahdLz7bap-VDs9h35A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCSju5G2aFaWMqn-_0YBtq5A": {
+      "category": "verified-independent",
+      "topics": ["science", "comedy"],
+      "note": "@standupmaths: Mathematics demonstrations and puzzles.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCSju5G2aFaWMqn-_0YBtq5A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC6nSFpj9HTCZ5t-N3Rm3-HA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@Vsauce: Science, philosophy, and curiosity essays.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC6nSFpj9HTCZ5t-N3Rm3-HA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCppTpb7BcZTQlIQVo5-0xiQ": {
+      "category": "verified-independent",
+      "topics": ["science", "travel-outdoors"],
+      "note": "@minutearth: Ecology, biology, and Earth science explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCppTpb7BcZTQlIQVo5-0xiQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCKzJFdi57J53Vr_BkTfN3uQ": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@PrimerBlobs: Simulated evolution, economics, and math explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCKzJFdi57J53Vr_BkTfN3uQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC1_uAIS3r8Vu6JjXWvastJg": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@mathologer: University-level mathematics proofs and visualizations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC1_uAIS3r8Vu6JjXWvastJg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCYNbYGl89UUowy8oXkipC-Q": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@DrBecky: Astrophysics research and space news.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCYNbYGl89UUowy8oXkipC-Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCwiykapHjd-Tj-anD2iuPAA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@RoyalInstitution: Public science lectures from The Royal Institution.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCwiykapHjd-Tj-anD2iuPAA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC4EY_qnSeAP1xGsh61eOoJA": {
+      "category": "verified-independent",
+      "topics": ["education", "history"],
+      "note": "@YaleCourses: Open Yale Courses university lectures.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC4EY_qnSeAP1xGsh61eOoJA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCLv7Gzc3VTO6ggFlXY0sOyw": {
+      "category": "verified-independent",
+      "topics": ["education", "science"],
+      "note": "@harvard: Harvard University lectures and research talks.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCLv7Gzc3VTO6ggFlXY0sOyw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC7DdEm33SyaTDtWYGO2CwdA": {
+      "category": "verified-independent",
+      "topics": ["science", "education"],
+      "note": "@physicsgirl: Physics experiments and science demonstrations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC7DdEm33SyaTDtWYGO2CwdA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCk0fGHsCEzGig-rSzkfCjMw": {
+      "category": "verified-independent",
+      "topics": ["technology", "education"],
+      "note": "@TheEngineeringMindset: Electrical, HVAC, and mechanical engineering tutorials.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCjMw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC7lHWw5kIMZI7YSXIz5wr3A": {
+      "category": "verified-independent",
+      "topics": ["science", "documentary"],
+      "note": "@Astrum: Astronomy, planetary science, and space exploration documentaries.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC7lHWw5kIMZI7YSXIz5wr3A",
+      "verifiedAt": "2026-12-09"
+    }
+  },
+  "handles": {}
+}

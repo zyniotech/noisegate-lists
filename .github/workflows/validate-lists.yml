@@ -23,3 +23,6 @@ jobs:
 
       - name: Validate registry, JSON v1/v2 schemas, IDs, and neutrality guardrails
         run: node scripts/validate.mjs
+
+      - name: Run appeal-guard self-tests
+        run: node scripts/check-appeal.mjs --self-test

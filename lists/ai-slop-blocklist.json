@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "listId": "ai-slop-blocklist",
+  "name": "AI Slop Blocklist",
+  "description": "Confirmed mass-produced automated synthetic and AI slop upload channels without disclosed human authorship.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-12-09T18:00:00Z",
+  "channels": {},
+  "handles": {}
+}

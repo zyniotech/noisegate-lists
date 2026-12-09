@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "listId": "verified-creators",
+  "name": "Verified Creators",
+  "description": "Human-verified directory of authentic independent creators with non-synthetic production and no recurring misinformation.",
+  "homepage": "https://github.com/zyniotech/noisegate-lists",
+  "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
+  "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
+  "license": "CC0-1.0",
+  "updatedAt": "2026-12-09T18:00:00Z",
+  "channels": {
+    "UC6107grRI4m0o2-emgoDnAA": {
+      "category": "verified-independent",
+      "topics": ["science", "technology"],
+      "note": "@smartereveryday: Engineering and physics experiments.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC6107grRI4m0o2-emgoDnAA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "category": "verified-independent",
+      "topics": ["science", "technology"],
+      "note": "@MarkRober: Engineering builds and science demonstrations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCY1kMZp36IQSyNx_9h4mpCg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCBa659QWEk1AI4Tg--mrJ2A": {
+      "category": "verified-independent",
+      "topics": ["education", "technology"],
+      "note": "@TomScottGo: Educational features on science, tech, and places.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCBa659QWEk1AI4Tg--mrJ2A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCBJycsmduvYEL83R_U4JriQ": {
+      "category": "verified-independent",
+      "topics": ["technology"],
+      "note": "@mkbhd: Consumer hardware and technology journalism.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCmtyQOKKmrMVaKuRXz02jbQ": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "gaming"],
+      "note": "@SebastianLague: Software simulations, algorithms, and graphics coding.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCmtyQOKKmrMVaKuRXz02jbQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCGKEMK3s-ZPbjVOIuAV8clQ": {
+      "category": "verified-independent",
+      "topics": ["programming-ai", "education"],
+      "note": "@CoreDumpped: Computer architecture and operating systems explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCGKEMK3s-ZPbjVOIuAV8clQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC4QZ_LsYcvcq7qOsOhpAX4A": {
+      "category": "verified-independent",
+      "topics": ["technology", "history"],
+      "note": "@ColdFusion: Documentaries on technology history and companies.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC9RM-iSvTu1uPJb8X5yp3EQ": {
+      "category": "verified-independent",
+      "topics": ["documentary", "science"],
+      "note": "@Wendoverproductions: Logistics, aviation, and geography documentaries.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC9RM-iSvTu1uPJb8X5yp3EQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCRcgy6GzDeccI7dkbbBna3Q": {
+      "category": "verified-independent",
+      "topics": ["documentary", "history"],
+      "note": "@LEMMiNO: Long-form research documentaries.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCRcgy6GzDeccI7dkbbBna3Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC22BdTgxefuvUivrjesETjg": {
+      "category": "verified-independent",
+      "topics": ["history", "education"],
+      "note": "@HistoryMatters: Concise animated history explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC22BdTgxefuvUivrjesETjg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCMmaBzfCCwZ2KqaBJjkj0fw": {
+      "category": "verified-independent",
+      "topics": ["history", "documentary"],
+      "note": "@KingsandGenerals: Animated historical military and political documentaries.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCT6Y5JJPKe_JDMivpKgVXew": {
+      "category": "verified-independent",
+      "topics": ["history", "documentary"],
+      "note": "@FallofCivilizations: Long-form documentaries on ancient civilizations.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCT6Y5JJPKe_JDMivpKgVXew",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCv_vLHiWVBh_FR9vbeuiY-A": {
+      "category": "verified-independent",
+      "topics": ["history", "education"],
+      "note": "@HistoriaCivilis: Historical analysis of Rome and classical antiquity.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCv_vLHiWVBh_FR9vbeuiY-A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCUcyEsEjhPEDf69RRVhRh4A": {
+      "category": "verified-independent",
+      "topics": ["history", "documentary"],
+      "note": "@TheGreatWar: Documentary coverage of early 20th-century history.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCUcyEsEjhPEDf69RRVhRh4A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCNIuvl7V8zACPpTmmNIqP2A": {
+      "category": "verified-independent",
+      "topics": ["history", "education"],
+      "note": "@OverSimplified: Animated historical overviews.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCNIuvl7V8zACPpTmmNIqP2A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC2C_jShtL725hvbm1arSV9w": {
+      "category": "verified-independent",
+      "topics": ["education", "documentary"],
+      "note": "@CGPGrey: Animated explainers on civics, history, and systems.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC2C_jShtL725hvbm1arSV9w",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCE2hJ9CYR57BYhk3TjGVG6w": {
+      "category": "verified-independent",
+      "topics": ["science", "technology"],
+      "note": "@BreakingLab: Science and energy technology explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCE2hJ9CYR57BYhk3TjGVG6w",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCFCEuCsyWP0YkP3CZ3Mr01Q": {
+      "category": "verified-independent",
+      "topics": ["finance-business", "education"],
+      "note": "@ThePlainBagel: Evidence-based personal finance and investing education.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCFCEuCsyWP0YkP3CZ3Mr01Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCkCGANrihzExmu9QiqZpPlQ": {
+      "category": "verified-independent",
+      "topics": ["finance-business", "documentary"],
+      "note": "@HowMoneyWorks: Economics and business history explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCkCGANrihzExmu9QiqZpPlQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCgNg3vwj3xt7QOrcIDaHdFg": {
+      "category": "verified-independent",
+      "topics": ["documentary", "finance-business"],
+      "note": "@Polymatter: Geopolitics, economics, and urbanism essays.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCgNg3vwj3xt7QOrcIDaHdFg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC0intLFzLaudFG-xAvUEO-A": {
+      "category": "verified-independent",
+      "topics": ["documentary", "travel-outdoors"],
+      "note": "@NotJustBikes: Urban planning and transportation engineering.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC0intLFzLaudFG-xAvUEO-A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCGc8ZVCsrR3dAuhvUbkbToQ": {
+      "category": "verified-independent",
+      "topics": ["documentary", "education"],
+      "note": "@CityBeautiful: City planning and architecture explainers.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCGc8ZVCsrR3dAuhvUbkbToQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCJquYOG5EL82sKTfH9aMA9Q": {
+      "category": "verified-independent",
+      "topics": ["music", "education"],
+      "note": "@RickBeato: Music production, theory, and artist interviews.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJquYOG5EL82sKTfH9aMA9Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCDq5v10l4wkV5-ZBIJJFbzQ": {
+      "category": "verified-independent",
+      "topics": ["food-cooking", "science"],
+      "note": "@EthanChlebowski: Food science and practical home cooking.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCDq5v10l4wkV5-ZBIJJFbzQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCqqJQ_cXSat0KIAVfIfKkVA": {
+      "category": "verified-independent",
+      "topics": ["food-cooking", "science"],
+      "note": "@JKenjiLopezAlt: Culinary science and step-by-step cooking.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCqqJQ_cXSat0KIAVfIfKkVA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCHDr4RtxwA1KqKGwxgdK4Vg": {
+      "category": "verified-independent",
+      "topics": ["technology", "history"],
+      "note": "@ComputerHistory: Computer History Museum lectures and archives.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCHDr4RtxwA1KqKGwxgdK4Vg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCXuqSBlHAE6Xw-yeJA0Tunw": {
+      "category": "verified-independent",
+      "topics": ["technology"],
+      "note": "@LinusTechTips: PC hardware testing and consumer tech reviews.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UChIs72whgZI9w6d6FhwGGHA": {
+      "category": "verified-independent",
+      "topics": ["technology", "gaming"],
+      "note": "@GamersNexus: Independent PC hardware benchmarking and engineering.",
+      "evidenceUrl": "https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCy0tKL1T7wFoYcxCe0xjN6Q": {
+      "category": "verified-independent",
+      "topics": ["technology", "history"],
+      "note": "@TechnologyConnections: Deep dives into everyday electrical and mechanical tech.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "verifiedAt": "2026-12-09"
+    },
+    "UClqhvGmHcvWL9w3R48t9QXQ": {
+      "category": "verified-independent",
+      "topics": ["automotive", "science"],
+      "note": "@EngineeringExplained: Automotive engineering and physics.",
+      "evidenceUrl": "https://www.youtube.com/channel/UClqhvGmHcvWL9w3R48t9QXQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCes1EvRjcKU4sY_UEavndBw": {
+      "category": "verified-independent",
+      "topics": ["automotive", "diy-crafts"],
+      "note": "@ChrisFix: Step-by-step automotive maintenance guides.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCes1EvRjcKU4sY_UEavndBw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCj1VqrHhDte54oLgPG4xpuQ": {
+      "category": "verified-independent",
+      "topics": ["technology", "diy-crafts"],
+      "note": "@StuffMadeHere: Custom robotics, machining, and engineering builds.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCj1VqrHhDte54oLgPG4xpuQ",
+      "verifiedAt": "2026-12-09"
+    },
+    "UC6x7GwJxuoABSosgVXDYtTw": {
+      "category": "verified-independent",
+      "topics": ["diy-crafts", "education"],
+      "note": "@IlikeToMakeStuff: Woodworking, electronics, and maker projects.",
+      "evidenceUrl": "https://www.youtube.com/channel/UC6x7GwJxuoABSosgVXDYtTw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCLOwKVD0bYHxaDZxXkK4piw": {
+      "category": "verified-independent",
+      "topics": ["documentary", "history"],
+      "note": "@KentoBento: Animated Asian history and investigative stories.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCLOwKVD0bYHxaDZxXkK4piw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCJkMlOu7faDgqh4PfzbpLdg": {
+      "category": "verified-independent",
+      "topics": ["art-design", "movies-tv"],
+      "note": "@Nerdwriter1: Video essays on film, art, and literature.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJkMlOu7faDgqh4PfzbpLdg",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCjFqcJQXGZ6T6sxyFB-5i6A": {
+      "category": "verified-independent",
+      "topics": ["movies-tv", "art-design"],
+      "note": "@EveryFrameAPainting: Film editing and cinematography analysis.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCjFqcJQXGZ6T6sxyFB-5i6A",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCErSSa3CaP_GJxmFpdjG9Jw": {
+      "category": "verified-independent",
+      "topics": ["movies-tv", "art-design"],
+      "note": "@LessonsfromtheScreenplay: Screenwriting and narrative structure analysis.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCErSSa3CaP_GJxmFpdjG9Jw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCJHA_jMfCvEnv-3kRjTCQXw": {
+      "category": "verified-independent",
+      "topics": ["food-cooking", "entertainment"],
+      "note": "@babishculinaryuniverse: Culinary recreations and cooking techniques.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJHA_jMfCvEnv-3kRjTCQXw",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCiDJtJKMICpb9B1qf7qjEOA": {
+      "category": "verified-independent",
+      "topics": ["diy-crafts", "technology"],
+      "note": "@AdamSavageTested: Prop making, fabrication, and workshop builds.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCiDJtJKMICpb9B1qf7qjEOA",
+      "verifiedAt": "2026-12-09"
+    },
+    "UCASM0cgfkJxQ1ICmRilfHLw": {
+      "category": "verified-independent",
+      "topics": ["finance-business", "education"],
+      "note": "@PatrickBoyleOnFinance: Financial markets, economics, and investment history.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw",
+      "verifiedAt": "2026-12-09"
+    }
+  },
+  "handles": {}
+}

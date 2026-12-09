@@ -1,0 +1,67 @@
+name: Appeal List Entry or Listing
+description: Contest an AI Slop Blocklist listing or request removal from a Verified list with primary evidence.
+title: "[Appeal] "
+labels: ["appeal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Automated appeal checks enforce:
+        1. GitHub account maturity of at least 30 days.
+        2. Maximum 2 open appeal issues per GitHub account.
+        3. Canonical 24-character YouTube Channel ID (`UC...`) and at least 2 distinct public `https://` evidence links (placeholder domains such as `example.com` are rejected).
+        4. Cooldown enforcement (`14` days after first rejection, `90` days after repeated rejections, and `90` days per account for the same channel).
+  - type: dropdown
+    id: target_list
+    attributes:
+      label: Target Directory List
+      options:
+        - AI Slop Blocklist
+        - Verified Creators
+        - Verified Education & Science
+    validations:
+      required: true
+  - type: input
+    id: channel_id
+    attributes:
+      label: Canonical YouTube Channel ID (UC...)
+      description: Required 24-character canonical ID starting with UC (for example, UCxxxxxxxxxxxxxxxxxxxxxx).
+      placeholder: UCxxxxxxxxxxxxxxxxxxxxxx
+    validations:
+      required: true
+  - type: dropdown
+    id: reason_type
+    attributes:
+      label: Appeal Reason
+      options:
+        - "False positive: authentic channel (AI Slop Blocklist appeal)"
+        - "Channel compromised, sold, or converted"
+        - "Recurring misinformation with primary-source rebuttal"
+        - "Owner verified + channel remediated"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence_urls
+    attributes:
+      label: Evidence URLs (minimum 2 distinct https:// links)
+      description: Provide at least 2 distinct https:// links to videos, channel pages, or primary sources (one per line). Placeholder domains such as example.com are rejected.
+      placeholder: |
+        https://www.youtube.com/watch?v=...
+        https://www.youtube.com/channel/UC...
+    validations:
+      required: true
+  - type: textarea
+    id: owner_verification
+    attributes:
+      label: Owner Verification Note (optional)
+      description: When claiming "Owner verified + channel remediated", temporarily place this issue code (for example, noisegate-appeal-123) in your YouTube channel About description so maintainers can verify ownership.
+      placeholder: "Verification code placed in channel About description: noisegate-appeal-<issue-number>"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Factual Summary
+      description: Concise, neutral explanation of the supporting evidence without insults or speculation.
+    validations:
+      required: true

@@ -9,15 +9,12 @@ body:
         Submit verifiable metadata only. **Do not include value judgments, insults, or speculation.**
         Always provide the canonical 24-character YouTube Channel ID (`UC...`), neutral `topics`, and a public `https://` source link.
         Every accepted entry also updates `open-channel-topics` (`lists/starter-topics.json`) with the channel's topics.
-  - type: dropdown
+  - type: input
     id: target_list
     attributes:
       label: Target Directory List
-      options:
-        - Community Watchlist & Disputed Claims
-        - Verified Creators
-        - Verified Education & Science
-        - Channel Topics
+      description: "Target list: Community Watchlist & Disputed Claims, Verified Creators, Verified Education & Science, or Channel Topics (prefilled automatically when submitted from the NoiseGate extension)."
+      placeholder: "Community Watchlist & Disputed Claims"
     validations:
       required: true
   - type: input

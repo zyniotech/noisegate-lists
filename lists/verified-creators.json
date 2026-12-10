@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T17:30:00Z",
+  "updatedAt": "2026-12-10T18:16:15Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53182,6 +53182,15 @@
       ],
       "note": "@GOMESS (GOMESS Official Channel): Independent creator covering music.",
       "evidenceUrl": "https://www.youtube.com/channel/UCkQ-GMcjKufNdL2viAEbzrQ",
+      "verifiedAt": "2026-12-10"
+    },
+    "UCB7TRghn_cOOq71aEAOvlzw": {
+      "category": "verified-independent",
+      "topics": [
+        "programming-ai"
+      ],
+      "note": "@green-code (Green Code): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCB7TRghn_cOOq71aEAOvlzw",
       "verifiedAt": "2026-12-10"
     }
   },

@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T17:30:00Z",
+  "updatedAt": "2026-12-10T18:16:15Z",
   "channels": {
     "UCYO_jab_esuFRV4b17AJtAw":{"topics":["science","education"],"note":"@3blue1brown: Mathematics visualizations and STEM explainers.","evidenceUrl":"https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw"},
     "UCHnyfMqiRRG1u-2MsSQLbXA":{"topics":["science","education"],"note":"@veritasium: Physics, engineering, and scientific inquiry.","evidenceUrl":"https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA"},
@@ -15365,7 +15365,8 @@
     "UCcPtN2tvT3hf9iAHf7J1ejA":{"topics":["music"],"note":"@ElyOtto: Canadian musician.","evidenceUrl":"https://www.youtube.com/channel/UCcPtN2tvT3hf9iAHf7J1ejA"},
     "UChySGRdPygnBQ2GZTo0hKkg":{"topics":["music"],"note":"@VeronicaRudian: Italian Pianist.","evidenceUrl":"https://www.youtube.com/channel/UChySGRdPygnBQ2GZTo0hKkg"},
     "UCU06XOgERkQV7xCsrNLTf4Q":{"topics":["music"],"note":"MC Hariel: Brazilian singer.","evidenceUrl":"https://www.youtube.com/channel/UCU06XOgERkQV7xCsrNLTf4Q"},
-    "UCkQ-GMcjKufNdL2viAEbzrQ":{"topics":["music"],"note":"@GOMESS (GOMESS Official Channel): Independent creator covering music.","evidenceUrl":"https://www.youtube.com/channel/UCkQ-GMcjKufNdL2viAEbzrQ"}
+    "UCkQ-GMcjKufNdL2viAEbzrQ":{"topics":["music"],"note":"@GOMESS (GOMESS Official Channel): Independent creator covering music.","evidenceUrl":"https://www.youtube.com/channel/UCkQ-GMcjKufNdL2viAEbzrQ"},
+    "UCB7TRghn_cOOq71aEAOvlzw":{"topics":["programming-ai"],"note":"@green-code (Green Code): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCB7TRghn_cOOq71aEAOvlzw"}
   },
   "handles": {
     "@3blue1brown": {

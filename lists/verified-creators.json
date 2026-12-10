@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T18:41:14Z",
+  "updatedAt": "2026-12-10T18:43:29Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53209,6 +53209,15 @@
       ],
       "note": "@notesfromslavy (Notes From Slavy): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCTBbt9Sihp-CwU7blev-cSA",
+      "verifiedAt": "2026-12-10"
+    },
+    "UCIgnGlGkVRhd4qNFcEwLL4A": {
+      "category": "verified-independent",
+      "topics": [
+        "programming-ai"
+      ],
+      "note": "@theaisearch (AI Search): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCIgnGlGkVRhd4qNFcEwLL4A",
       "verifiedAt": "2026-12-10"
     }
   },

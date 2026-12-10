@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T18:16:15Z",
+  "updatedAt": "2026-12-10T18:41:02Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53191,6 +53191,15 @@
       ],
       "note": "@green-code (Green Code): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCB7TRghn_cOOq71aEAOvlzw",
+      "verifiedAt": "2026-12-10"
+    },
+    "UCRFDs4h5XIDK3YfZVSbhqmA": {
+      "category": "verified-independent",
+      "topics": [
+        "documentary"
+      ],
+      "note": "@thezurkieshow (the zurkie show): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCRFDs4h5XIDK3YfZVSbhqmA",
       "verifiedAt": "2026-12-10"
     }
   },

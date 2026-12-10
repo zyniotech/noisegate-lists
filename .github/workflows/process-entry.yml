@@ -1,0 +1,76 @@
+name: Process Channel Entry
+
+on:
+  issues:
+    types: [closed]
+
+concurrency:
+  group: process-entry-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  apply-entry:
+    if: >-
+      github.event.issue.state_reason == 'completed' &&
+      !github.event.issue.pull_request &&
+      !contains(github.event.issue.labels.*.name, 'appeal') &&
+      (contains(github.event.issue.labels.*.name, 'entry-submission') || startsWith(github.event.issue.title, '[Entry]'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Parse and apply issue entry to filter lists
+        id: apply
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+        run: node scripts/process-entry.mjs
+
+      - name: Validate updated filter lists
+        if: steps.apply.outputs.applied == 'true'
+        run: node scripts/validate.mjs
+
+      - name: Commit and push updated lists to main
+        if: steps.apply.outputs.applied == 'true'
+        id: push
+        env:
+          CHANNEL_ID: ${{ steps.apply.outputs.channel_id }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -z "$(git status --porcelain lists/)" ]; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lists/
+          git commit -m "Add ${CHANNEL_ID} from #${ISSUE_NUMBER}"
+          git pull --rebase origin main
+          git push origin main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Comment confirmation on issue
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          CHANNEL_ID: ${{ steps.apply.outputs.channel_id }}
+          UPDATED_FILES: ${{ steps.apply.outputs.updated_files }}
+          COMMIT_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "Added \`${CHANNEL_ID}\` to \`${UPDATED_FILES}\` in commit \`${COMMIT_SHA}\`."

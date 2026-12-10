@@ -18,6 +18,14 @@ body:
     validations:
       required: true
   - type: input
+    id: category
+    attributes:
+      label: Category Slug (optional)
+      description: "Optional category slug (prefilled by NoiseGate): ai-synthetic, synthetic-mass-upload, content-farm, reupload-compilation, verified-independent, or topic-match."
+      placeholder: ai-synthetic
+    validations:
+      required: false
+  - type: input
     id: channel_id
     attributes:
       label: Canonical YouTube Channel ID (UC...)

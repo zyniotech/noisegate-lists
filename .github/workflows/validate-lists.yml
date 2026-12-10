@@ -26,3 +26,6 @@ jobs:
 
       - name: Run appeal-guard self-tests
         run: node scripts/check-appeal.mjs --self-test
+
+      - name: Run process-entry self-tests
+        run: node scripts/process-entry.mjs --self-test

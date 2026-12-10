@@ -140,11 +140,17 @@ Sobald ein Issue mit Label `appeal` geoeffnet, bearbeitet oder gelabelt wird, pr
 3. **Labels anlegen (optional fuer saubere Farben)**:
    - `appeal`, `override-cooldown`, `low-trust-account`, `appeal-rejected-auto`, `needs-evidence`, `entry-submission`, `correction`.
 
+- **Issue auf GitHub schließen (`Close as completed`) = Auto-Merge auf `main`:**
+  - Sobald ein Maintainer (`admin`, `maintain` oder `write`) ein `entry-submission`-Issue auf GitHub als **Completed** schließt, läuft automatisch [`.github/workflows/process-entry.yml`](.github/workflows/process-entry.yml) (`scripts/process-entry.mjs`), prüft Berechtigung + `scripts/validate.mjs`, trägt den Kanal in die gewählte Liste (inkl. `starter-topics.json`-Sync bei Verified-Listen) ein und pusht direkt auf `main`.
+  - Bei **Close as not planned** (Ablehnung) passiert nichts.
+  - Wichtig: Auf `main` darf keine Branch-Protection-Regel „Require a pull request before merging“ den `github-actions[bot]`-Push blockieren.
+
 ### Exakte lokale Befehle vor jedem Commit
 
 ```powershell
 node scripts/validate.mjs
 node scripts/check-appeal.mjs --self-test
+node scripts/process-entry.mjs --self-test
 git status
 git add .
 git commit -m "Update filter lists and verify schemas"

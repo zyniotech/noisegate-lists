@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T18:43:29Z",
+  "updatedAt": "2026-12-10T18:43:44Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53218,6 +53218,15 @@
       ],
       "note": "@theaisearch (AI Search): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCIgnGlGkVRhd4qNFcEwLL4A",
+      "verifiedAt": "2026-12-10"
+    },
+    "UCOqKTCGr0tUKHXbVE7AMGSQ": {
+      "category": "verified-independent",
+      "topics": [
+        "documentary"
+      ],
+      "note": "@dominichartt (Dominic Hart): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCOqKTCGr0tUKHXbVE7AMGSQ",
       "verifiedAt": "2026-12-10"
     }
   },

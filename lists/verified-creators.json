@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-10T18:43:44Z",
+  "updatedAt": "2026-12-11T17:36:06Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53228,6 +53228,15 @@
       "note": "@dominichartt (Dominic Hart): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCOqKTCGr0tUKHXbVE7AMGSQ",
       "verifiedAt": "2026-12-10"
+    },
+    "UCGwns8iFnP0WbTK9e0PUxIg": {
+      "category": "verified-independent",
+      "topics": [
+        "programming-ai"
+      ],
+      "note": "@easy_riders (Easy Riders): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCGwns8iFnP0WbTK9e0PUxIg",
+      "verifiedAt": "2026-12-11"
     }
   },
   "handles": {}

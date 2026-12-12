@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=correction.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-12T20:02:40Z",
+  "updatedAt": "2026-12-12T20:02:51Z",
   "channels": {
     "UCYO_jab_esuFRV4b17AJtAw":{"topics":["science","education"],"note":"@3blue1brown: Mathematics visualizations and STEM explainers.","evidenceUrl":"https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw"},
     "UCHnyfMqiRRG1u-2MsSQLbXA":{"topics":["science","education"],"note":"@veritasium: Physics, engineering, and scientific inquiry.","evidenceUrl":"https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA"},
@@ -15372,7 +15372,8 @@
     "UCIgnGlGkVRhd4qNFcEwLL4A":{"topics":["programming-ai"],"note":"@theaisearch (AI Search): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCIgnGlGkVRhd4qNFcEwLL4A"},
     "UCOqKTCGr0tUKHXbVE7AMGSQ":{"topics":["documentary"],"note":"@dominichartt (Dominic Hart): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCOqKTCGr0tUKHXbVE7AMGSQ"},
     "UCGwns8iFnP0WbTK9e0PUxIg":{"topics":["programming-ai"],"note":"@easy_riders (Easy Riders): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCGwns8iFnP0WbTK9e0PUxIg"},
-    "UCLPlPHlHCm3c5Sz_aEkJIIg":{"topics":["education"],"note":"@justinesfrench (Learn French With Justine): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCLPlPHlHCm3c5Sz_aEkJIIg"}
+    "UCLPlPHlHCm3c5Sz_aEkJIIg":{"topics":["education"],"note":"@justinesfrench (Learn French With Justine): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCLPlPHlHCm3c5Sz_aEkJIIg"},
+    "UCZmqD32fOzWZGmmNf-0qNlA":{"topics":["education"],"note":"@talkinfrench (Talk in French): Verified independent channel.","evidenceUrl":"https://www.youtube.com/channel/UCZmqD32fOzWZGmmNf-0qNlA"}
   },
   "handles": {
     "@3blue1brown": {

@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-12T20:02:40Z",
+  "updatedAt": "2026-12-12T20:02:51Z",
   "channels": {
     "UCYO_jab_esuFRV4b17AJtAw": {
       "category": "verified-independent",
@@ -55864,6 +55864,15 @@
       ],
       "note": "@justinesfrench (Learn French With Justine): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCLPlPHlHCm3c5Sz_aEkJIIg",
+      "verifiedAt": "2026-12-12"
+    },
+    "UCZmqD32fOzWZGmmNf-0qNlA": {
+      "category": "verified-independent",
+      "topics": [
+        "education"
+      ],
+      "note": "@talkinfrench (Talk in French): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCZmqD32fOzWZGmmNf-0qNlA",
       "verifiedAt": "2026-12-12"
     }
   },

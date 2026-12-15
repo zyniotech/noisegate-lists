@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-12T20:02:51Z",
+  "updatedAt": "2026-12-15T19:25:29Z",
   "channels": {
     "UCYO_jab_esuFRV4b17AJtAw": {
       "category": "verified-independent",
@@ -55874,6 +55874,15 @@
       "note": "@talkinfrench (Talk in French): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCZmqD32fOzWZGmmNf-0qNlA",
       "verifiedAt": "2026-12-12"
+    },
+    "UCW-B3YqxljqVGYChJS0FjxQ": {
+      "category": "verified-independent",
+      "topics": [
+        "education"
+      ],
+      "note": "@theinvisiblehandco (The Invisible Hand): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCW-B3YqxljqVGYChJS0FjxQ",
+      "verifiedAt": "2026-12-15"
     }
   },
   "handles": {}

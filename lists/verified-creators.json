@@ -7,7 +7,7 @@
   "submissionUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=channel-entry.yml",
   "removalUrl": "https://github.com/zyniotech/noisegate-lists/issues/new?template=appeal.yml",
   "license": "CC0-1.0",
-  "updatedAt": "2026-12-11T17:36:06Z",
+  "updatedAt": "2026-12-15T19:25:16Z",
   "channels": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "category": "verified-independent",
@@ -53237,6 +53237,15 @@
       "note": "@easy_riders (Easy Riders): Verified independent channel.",
       "evidenceUrl": "https://www.youtube.com/channel/UCGwns8iFnP0WbTK9e0PUxIg",
       "verifiedAt": "2026-12-11"
+    },
+    "UCwQnoax3HWID1WOzZ4mqLPQ": {
+      "category": "verified-independent",
+      "topics": [
+        "history"
+      ],
+      "note": "@colehastings (Cole Hastings): Verified independent channel.",
+      "evidenceUrl": "https://www.youtube.com/channel/UCwQnoax3HWID1WOzZ4mqLPQ",
+      "verifiedAt": "2026-12-15"
     }
   },
   "handles": {}
